@@ -6,6 +6,10 @@ A sanitized collection of Ghidra analysis exports for independent review of the 
 
 FiveM players deserve transparent security practices. No server community should require an unverified third-party launcher or claim to integrate Easy Anti-Cheat (EAC) without evidence that supports that claim. Developers should explain which anti-cheat software is installed, what information is collected, and which services the software contacts.
 
+## PROOF FROM THERE DEVS
+<img width="1082" height="735" alt="image" src="https://github.com/user-attachments/assets/544e4059-c15f-4655-99f7-42e21dcdc9f4" />
+
+
 **Finding: The reviewed TownsM launcher dump contains no identified direct references to, or clear evidence of communication with, Easy Anti-Cheat.**
 
 That finding applies to the supplied launcher analysis only. The complete downloaded client and its anti-cheat libraries were not supplied, and runtime network traffic was not captured. It does not establish that EAC is absent from every component of the product, nor that the launcher is malicious. Claims of EAC integration should be independently substantiated by the publisher.
